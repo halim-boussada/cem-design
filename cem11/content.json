@@ -1,0 +1,371 @@
+{
+  "company": {
+    "phone": "+216 XX XXX XXX",
+    "email": "contact@cem-tunisie.com",
+    "emailFooter": "contact@cem-tunisie.tn",
+    "address": "Zone Industrielle, Tunis, Tunisie",
+    "hours": "Lun–Ven · 8h00 – 17h30",
+    "footerAbout": "Leader en solutions électromécaniques depuis 1986. Excellence, innovation et qualité au service de l'industrie tunisienne et internationale.",
+    "footerAddress": "Adresse, Tunis, Tunisie",
+    "copyright": "© 2026 CEM Tunisie - Tous Droits Réservés | Conçu avec Excellence"
+  },
+  "hero": {
+    "badge": "Depuis 1986 · Made in Tunisia",
+    "stats": [
+      {
+        "value": "38",
+        "label": "Ans d'expertise"
+      },
+      {
+        "value": "11k+",
+        "label": "Transformateurs"
+      },
+      {
+        "value": "500+",
+        "label": "Clients"
+      }
+    ],
+    "mobileStats": [
+      {
+        "value": "38",
+        "label": "Ans"
+      },
+      {
+        "value": "10k+",
+        "label": "Unités"
+      },
+      {
+        "value": "500+",
+        "label": "Clients"
+      }
+    ],
+    "cards": [
+      {
+        "title": "Certifié IEC & EN",
+        "subtitle": "Normes internationales garanties"
+      },
+      {
+        "title": "Livraison rapide",
+        "subtitle": "Délais maîtrisés sur mesure"
+      },
+      {
+        "title": "Garantie 2 ans",
+        "subtitle": "SAV réactif 24/7"
+      }
+    ]
+  },
+  "partners": {
+    "title": "Partenaires de Confiance",
+    "subtitle": "Plus de 500 clients nous font confiance depuis 1986",
+    "list": [
+      "STEG",
+      "SONEDE",
+      "ONAS",
+      "Industries",
+      "Secteur Public"
+    ]
+  },
+  "videos": {
+    "hero": "cemhero.mp4",
+    "gallery": "videocem.mp4"
+  },
+  "gallery": {
+    "subtitle": "NOTRE ATELIER",
+    "title": "Fabrication de Haute Précision",
+    "description": "Découvrez notre processus de fabrication professionnel et nos installations de pointe",
+    "images": [
+      {
+        "src": "1.jpeg",
+        "alt": "Transformateur CEM 1",
+        "caption": "Transformateur de Distribution"
+      },
+      {
+        "src": "2.jpeg",
+        "alt": "Transformateur CEM 2",
+        "caption": "Contrôle Qualité"
+      },
+      {
+        "src": "3.jpeg",
+        "alt": "Transformateur CEM 3",
+        "caption": "Produit Fini"
+      }
+    ]
+  },
+  "productsAnim": [
+    {
+      "specs": [
+        {
+          "title": "Gamme de Puissance",
+          "value": "50 kVA à 2500 kVA\nDistribution triphasée"
+        },
+        {
+          "title": "Tensions Nominales",
+          "value": "MT: 10kV, 15kV, 20kV, 33kV\nBT: 400V, 690V"
+        },
+        {
+          "title": "Refroidissement",
+          "value": "ONAN, ONAF\nImmergé ou type sec"
+        },
+        {
+          "title": "Protection & Isolation",
+          "value": "IP 23 à IP 56\nClasse F/H selon IEC"
+        }
+      ],
+      "title": "Excellence Technique & Innovation",
+      "btnText": "Obtenir un Devis Personnalisé",
+      "desc1": "Nos transformateurs de distribution sont conçus avec les technologies les plus avancées pour garantir une efficacité énergétique maximale et une fiabilité exceptionnelle dans les environnements industriels les plus exigeants.",
+      "desc2": "Chaque unité est testée rigoureusement selon les normes internationales avant livraison, assurant une performance optimale et une longévité supérieure."
+    },
+    {
+      "specs": [
+        {
+          "title": "Gamme de Puissance",
+          "value": "0.12 kW à 250 kW\nTriphasé et monophasé"
+        },
+        {
+          "title": "Rendement Énergétique",
+          "value": "Classes IE1, IE2, IE3, IE4\nPremium efficiency"
+        },
+        {
+          "title": "Protection",
+          "value": "IP 55, IP 56, IP 65, IP 66\nEnvironnements sévères"
+        },
+        {
+          "title": "Options Montage",
+          "value": "B3, B5, B14, B35, V1\nPersonnalisations disponibles"
+        }
+      ],
+      "title": "Moteurs Électriques Haute Performance",
+      "btnText": "Demander une Consultation",
+      "desc1": "Nos moteurs asynchrones triphasés intègrent les dernières innovations en matière de rendement énergétique. Conçus pour répondre aux classes d'efficacité IE3 et IE4, ils garantissent des économies d'énergie significatives tout en offrant une puissance constante.",
+      "desc2": "Disponibles en version basse et haute tension, nos moteurs s'adaptent à toutes les applications industrielles nécessitant fiabilité et performance."
+    },
+    {
+      "specs": [
+        {
+          "title": "Types de Pompes",
+          "value": "Centrifuges, submersibles\nSurpresseurs et groupes"
+        },
+        {
+          "title": "Caractéristiques",
+          "value": "Débits: 5 à 500 m³/h\nHMT jusqu'à 200m"
+        },
+        {
+          "title": "Matériaux",
+          "value": "Fonte, Inox 304/316\nBronze naval"
+        },
+        {
+          "title": "Applications",
+          "value": "Eau potable, irrigation\nIndustrie, assainissement"
+        }
+      ],
+      "title": "Électro-Pompes Industrielles",
+      "btnText": "Configurer Votre Solution",
+      "desc1": "Nos électro-pompes combinent moteurs haute performance et hydraulique de précision pour des solutions de pompage fiables et efficaces. Conçues pour résister aux conditions les plus exigeantes, elles assurent un débit constant et une pression optimale.",
+      "desc2": "Du pompage d'eau potable aux applications industrielles complexes, nos solutions s'adaptent à tous vos besoins en matière de transfert de fluides."
+    }
+  ],
+  "products": [
+    {
+      "features": [
+        "Puissance: 50 kVA à 2500 kVA",
+        "Refroidissement: ONAN, ONAF",
+        "Types: Immergé huile minérale ou sec enrobé",
+        "Conformité: IEC 60076, EN 50588",
+        "Options: Prises de réglage, protections thermiques",
+        "Personnalisation complète disponible"
+      ],
+      "name": "Transformateurs Distribution",
+      "imageAlt": "Transformateur de Distribution",
+      "image": "transformateur.jpeg",
+      "shortDesc": "Transformateurs triphasés et monophasés pour réseaux de distribution électrique moyenne et basse tension."
+    },
+    {
+      "features": [
+        "Puissance: 0.12 kW à 250 kW",
+        "Rendement: IE1, IE2, IE3, IE4",
+        "Protection: IP 55, IP 56, IP 65, IP 66",
+        "Montage: B3, B5, B14, B35, V1",
+        "Isolation: Classe F ou H",
+        "Options: Frein, encoder, ventilation forcée"
+      ],
+      "name": "Moteurs Électriques",
+      "imageAlt": "Moteur Électrique",
+      "image": "moteur.png",
+      "shortDesc": "Moteurs asynchrones triphasés haute performance et moteurs monophasés pour applications industrielles et commerciales."
+    },
+    {
+      "features": [
+        "Types: Centrifuges, submersibles, surpresseurs",
+        "Débits: 5 à 500 m³/h",
+        "HMT: jusqu'à 200 mètres",
+        "Matériaux: Fonte, Inox 304/316, Bronze",
+        "Applications: Domestique, agricole, industriel",
+        "Groupes de surpression sur demande"
+      ],
+      "name": "Électro-Pompes",
+      "imageAlt": "Électro-Pompe",
+      "image": "pomp.jpg",
+      "shortDesc": "Solutions complètes de pompage pour eau potable, irrigation agricole, applications industrielles et traitement des eaux."
+    }
+  ],
+  "whyCEM": {
+    "features": [
+      {
+        "title": "Qualité Certifiée",
+        "description": "Conformité aux normes internationales IEC, IEEE et EN. Chaque produit est testé selon des protocoles rigoureux garantissant performance et fiabilité."
+      },
+      {
+        "title": "Expertise Technique",
+        "description": "Équipe d'ingénieurs qualifiés avec plus de 38 ans d'expérience en conception, fabrication et maintenance électromécanique."
+      },
+      {
+        "title": "Innovation Continue",
+        "description": "Investissement constant en R&D pour offrir des solutions à haute efficacité énergétique répondant aux défis modernes."
+      },
+      {
+        "title": "Garantie & SAV",
+        "description": "Service après-vente réactif disponible 24/7. Garantie étendue et support technique pour assurer la continuité de vos opérations."
+      },
+      {
+        "title": "Solutions Sur-Mesure",
+        "description": "Personnalisation complète selon vos besoins spécifiques: tensions, puissances, protections et configurations particulières."
+      },
+      {
+        "title": "Production Locale",
+        "description": "Fabrication 100% tunisienne garantissant qualité, traçabilité et contribution au développement industriel national."
+      }
+    ]
+  },
+  "industries": [
+    "Industrie Manufacturière",
+    "Eau & Assainissement",
+    "Distribution Électrique",
+    "Agriculture & Irrigation",
+    "Bâtiments & Infrastructure",
+    "Construction & Travaux"
+  ],
+  "certifications": [
+    "IEC 60076",
+    "EN 50588",
+    "IEEE Standards",
+    "ISO 9001"
+  ],
+  "testimonials": [
+    {
+      "name": "Mohamed Salah",
+      "role": "Directeur Technique, STEG Région Nord",
+      "initials": "MS",
+      "text": "CEM Tunisie nous accompagne depuis plus de 15 ans dans nos projets de distribution électrique. Leur expertise technique et la qualité de leurs transformateurs sont irréprochables. Un partenaire de confiance."
+    },
+    {
+      "name": "Fatma Ayari",
+      "role": "Ingénieur Principal, SONEDE",
+      "initials": "FA",
+      "text": "Nous avons équipé plusieurs stations de pompage avec les électro-pompes CEM. La robustesse des équipements et le service après-vente réactif font toute la différence. Excellente qualité tunisienne."
+    },
+    {
+      "name": "Karim Ben Ali",
+      "role": "Responsable Maintenance, Groupe Industriel XYZ",
+      "initials": "KB",
+      "text": "Les moteurs électriques IE3 installés dans notre usine ont permis de réduire notre consommation énergétique de 18%. Un investissement rentable et une équipe technique très professionnelle."
+    }
+  ],
+  "statistics": [
+    {
+      "target": 38,
+      "label": "Années d'Excellence",
+      "suffix": ""
+    },
+    {
+      "target": 11000,
+      "label": "Transformateurs Fabriqués",
+      "suffix": ""
+    },
+    {
+      "target": 500,
+      "label": "Clients Satisfaits",
+      "suffix": ""
+    },
+    {
+      "target": 100,
+      "label": "Professionnels Experts",
+      "suffix": ""
+    }
+  ],
+  "cta": {
+    "title": "Prêt à Démarrer Votre Projet ?",
+    "description": "Contactez nos experts pour une consultation gratuite et un devis personnalisé adapté à vos besoins spécifiques",
+    "primaryBtn": "Demander un Devis",
+    "secondaryBtn": "Découvrir nos Solutions"
+  },
+  "chatResponses": [
+    {
+      "keys": [
+        "transformateur",
+        "transform"
+      ],
+      "reply": "Nos transformateurs de distribution vont de 50 kVA à 2500 kVA, conformes IEC 60076 et EN 50588. Immergés huile ou secs enrobés. Voulez-vous un devis sur mesure ?"
+    },
+    {
+      "keys": [
+        "moteur",
+        "motor"
+      ],
+      "reply": "Nos moteurs asynchrones triphasés couvrent 0.12 kW à 250 kW, classes IE1 à IE4, protection IP55 à IP66. Disponibles en différentes configurations de montage."
+    },
+    {
+      "keys": [
+        "pomp",
+        "pompe",
+        "électro-pompe"
+      ],
+      "reply": "Nos électro-pompes sont adaptées à l'eau potable, l'irrigation agricole et les applications industrielles. Gamme complète monophasée et triphasée."
+    },
+    {
+      "keys": [
+        "prix",
+        "devis",
+        "tarif",
+        "cout",
+        "coût"
+      ],
+      "reply": "Pour un devis personnalisé, contactez-nous via le formulaire de contact ou appelez le +216 XX XXX XXX. Nous répondons sous 24h."
+    },
+    {
+      "keys": [
+        "certif",
+        "norme",
+        "iec",
+        "iso"
+      ],
+      "reply": "Tous nos produits sont certifiés IEC 60076, EN 50588 et ISO 9001. Chaque unité est testée en usine avant livraison."
+    },
+    {
+      "keys": [
+        "garantie",
+        "sav",
+        "service"
+      ],
+      "reply": "Nous offrons une garantie 2 ans sur tous nos produits avec un service après-vente disponible 24/7."
+    },
+    {
+      "keys": [
+        "livraison",
+        "délai",
+        "delai"
+      ],
+      "reply": "Les délais de livraison varient selon la puissance et la configuration. En général 4 à 8 semaines pour les produits sur mesure."
+    },
+    {
+      "keys": [
+        "contact",
+        "appel",
+        "téléphone",
+        "telephone",
+        "email"
+      ],
+      "reply": "Contactez-nous : Tél. +216 XX XXX XXX — Email : contact@cem-tunisie.com — ou utilisez le formulaire de contact en bas de page."
+    }
+  ]
+}

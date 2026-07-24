@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CEM Admin — Gestion du Contenu</title>
+  <link rel="icon" type="image/png" href="./cemlogo.png">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <!-- ── Login overlay ──────────────────────────────────────────────────── -->
+  <div id="login-overlay">
+    <div class="login-card">
+      <div class="login-logo"><span>CEM</span> ADMIN</div>
+      <h2>Connexion</h2>
+      <p>Entrez le mot de passe pour accéder au panneau d'administration.</p>
+      <div class="login-field">
+        <input type="password" id="login-password" placeholder="Mot de passe" autocomplete="current-password">
+        <button id="login-btn">Connexion</button>
+      </div>
+      <p class="login-error" id="login-error"></p>
+    </div>
+  </div>
+
+  <!-- ── App shell ──────────────────────────────────────────────────────── -->
+  <div id="sidebar-backdrop"></div>
+  <div id="app" style="display:none;">
+
+    <!-- Sidebar -->
+    <aside id="sidebar">
+      <div class="sidebar-logo">
+        <span class="logo-cem">CEM</span>
+        <span class="logo-admin">Admin</span>
+      </div>
+
+      <nav class="sidebar-nav">
+        <button class="nav-btn active" data-tab="company">
+          <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          Entreprise
+        </button>
+        <button class="nav-btn" data-tab="hero">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+          Hero
+        </button>
+        <button class="nav-btn" data-tab="partners">
+          <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Partenaires
+        </button>
+        <button class="nav-btn" data-tab="products">
+          <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+          Produits
+        </button>
+        <button class="nav-btn" data-tab="productsAnim">
+          <svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          Animation Produits
+        </button>
+        <button class="nav-btn" data-tab="whyCEM">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          Atouts CEM
+        </button>
+        <button class="nav-btn" data-tab="industries">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          Industries
+        </button>
+        <button class="nav-btn" data-tab="certifications">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+          Certifications
+        </button>
+        <button class="nav-btn" data-tab="testimonials">
+          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Témoignages
+        </button>
+        <button class="nav-btn" data-tab="statistics">
+          <svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          Statistiques
+        </button>
+        <button class="nav-btn" data-tab="cta">
+          <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          Appel à l'Action
+        </button>
+        <button class="nav-btn" data-tab="videos">
+          <svg viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+          Vidéos
+        </button>
+        <button class="nav-btn" data-tab="gallery">
+          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          Galerie
+        </button>
+        <button class="nav-btn" data-tab="chat">
+          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Chatbot
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a href="/" target="_blank" class="preview-link">
+          <svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          Voir le site
+        </a>
+        <button id="logout-btn" class="logout-btn">Déconnexion</button>
+      </div>
+    </aside>
+
+    <!-- Main content -->
+    <main id="main-content">
+      <div class="top-bar">
+        <div class="top-bar-left">
+          <button id="menu-toggle" aria-label="Menu">
+            <svg viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <h1 id="section-title">Informations Entreprise</h1>
+        </div>
+        <div class="top-bar-right">
+          <span id="save-status"></span>
+          <button id="save-btn" class="save-btn">
+            <svg viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+            <span class="save-label">Enregistrer</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Tab panels -->
+      <div id="panels">
+
+        <!-- Company -->
+        <div class="panel active" id="panel-company">
+          <div class="panel-section">
+            <h3 class="panel-section-title">Contact</h3>
+            <div class="field-grid">
+              <div class="field-group">
+                <label>Téléphone</label>
+                <input type="text" data-path="company.phone" placeholder="+216 XX XXX XXX">
+              </div>
+              <div class="field-group">
+                <label>Email (nav + chatbot)</label>
+                <input type="text" data-path="company.email" placeholder="contact@cem-tunisie.com">
+              </div>
+              <div class="field-group">
+                <label>Email (contact + footer)</label>
+                <input type="text" data-path="company.emailFooter" placeholder="contact@cem-tunisie.tn">
+              </div>
+              <div class="field-group">
+                <label>Adresse</label>
+                <input type="text" data-path="company.address" placeholder="Zone Industrielle, Tunis, Tunisie">
+              </div>
+              <div class="field-group">
+                <label>Horaires</label>
+                <input type="text" data-path="company.hours" placeholder="Lun–Ven · 8h00 – 17h30">
+              </div>
+              <div class="field-group">
+                <label>Adresse footer (courte)</label>
+                <input type="text" data-path="company.footerAddress" placeholder="Adresse, Tunis, Tunisie">
+              </div>
+            </div>
+          </div>
+          <div class="panel-section">
+            <h3 class="panel-section-title">Footer</h3>
+            <div class="field-group">
+              <label>Texte à propos (footer)</label>
+              <textarea data-path="company.footerAbout" rows="3" placeholder="Leader en solutions électromécaniques…"></textarea>
+            </div>
+            <div class="field-group">
+              <label>Copyright</label>
+              <input type="text" data-path="company.copyright" placeholder="© 2026 CEM Tunisie…">
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero -->
+        <div class="panel" id="panel-hero">
+          <div class="panel-section">
+            <h3 class="panel-section-title">Statistiques Hero (desktop)</h3>
+            <div id="hero-stats-container"></div>
+          </div>
+          <div class="panel-section">
+            <h3 class="panel-section-title">Statistiques Hero (mobile)</h3>
+            <div id="hero-mobile-stats-container"></div>
+          </div>
+          <div class="panel-section">
+            <h3 class="panel-section-title">Cartes bas du hero</h3>
+            <div id="hero-cards-container"></div>
+          </div>
+        </div>
+
+        <!-- Partners -->
+        <div class="panel" id="panel-partners">
+          <div class="panel-section">
+            <h3 class="panel-section-title">En-tête section</h3>
+            <div class="field-grid">
+              <div class="field-group">
+                <label>Titre</label>
+                <input type="text" data-path="partners.title" placeholder="Partenaires de Confiance">
+              </div>
+              <div class="field-group">
+                <label>Sous-titre</label>
+                <input type="text" data-path="partners.subtitle" placeholder="Plus de 500 clients…">
+              </div>
+            </div>
+          </div>
+          <div class="panel-section">
+            <h3 class="panel-section-title">Liste des partenaires</h3>
+            <div id="partners-list-container"></div>
+            <button class="add-btn" id="add-partner">+ Ajouter un partenaire</button>
+          </div>
+        </div>
+
+        <!-- Products -->
+        <div class="panel" id="panel-products">
+          <div id="products-container"></div>
+        </div>
+
+        <!-- Products Animation -->
+        <div class="panel" id="panel-productsAnim">
+          <div id="products-anim-container"></div>
+        </div>
+
+        <!-- Why CEM -->
+        <div class="panel" id="panel-whyCEM">
+          <div id="why-cem-container"></div>
+          <button class="add-btn" id="add-feature">+ Ajouter un atout</button>
+        </div>
+
+        <!-- Industries -->
+        <div class="panel" id="panel-industries">
+          <div class="panel-section">
+            <h3 class="panel-section-title">Secteurs</h3>
+            <div id="industries-container"></div>
+            <button class="add-btn" id="add-industry">+ Ajouter un secteur</button>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="panel" id="panel-certifications">
+          <div class="panel-section">
+            <h3 class="panel-section-title">Certifications</h3>
+            <div id="certifications-container"></div>
+            <button class="add-btn" id="add-cert">+ Ajouter une certification</button>
+          </div>
+        </div>
+
+        <!-- Testimonials -->
+        <div class="panel" id="panel-testimonials">
+          <div id="testimonials-container"></div>
+          <button class="add-btn" id="add-testimonial">+ Ajouter un témoignage</button>
+        </div>
+
+        <!-- Statistics -->
+        <div class="panel" id="panel-statistics">
+          <div id="statistics-container"></div>
+          <button class="add-btn" id="add-stat">+ Ajouter une statistique</button>
+        </div>
+
+        <!-- CTA -->
+        <div class="panel" id="panel-cta">
+          <div class="panel-section">
+            <h3 class="panel-section-title">Appel à l'action</h3>
+            <div class="field-group">
+              <label>Titre</label>
+              <input type="text" data-path="cta.title" placeholder="Prêt à Démarrer Votre Projet ?">
+            </div>
+            <div class="field-group">
+              <label>Description</label>
+              <textarea data-path="cta.description" rows="2"></textarea>
+            </div>
+            <div class="field-grid">
+              <div class="field-group">
+                <label>Bouton principal</label>
+                <input type="text" data-path="cta.primaryBtn" placeholder="Demander un Devis">
+              </div>
+              <div class="field-group">
+                <label>Bouton secondaire</label>
+                <input type="text" data-path="cta.secondaryBtn" placeholder="Découvrir nos Solutions">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Videos -->
+        <div class="panel" id="panel-videos">
+          <div class="panel-section">
+            <h3 class="panel-section-title">Vidéo Hero (arrière-plan)</h3>
+            <p class="panel-hint">Vidéo affichée en arrière-plan dans la section d'accueil. Format MP4 recommandé.</p>
+            <div id="video-hero-container"></div>
+          </div>
+          <div class="panel-section">
+            <h3 class="panel-section-title">Vidéo Galerie (visite virtuelle)</h3>
+            <p class="panel-hint">Vidéo affichée dans la section galerie / atelier. Format MP4 recommandé.</p>
+            <div id="video-gallery-container"></div>
+          </div>
+        </div>
+
+        <!-- Gallery -->
+        <div class="panel" id="panel-gallery">
+          <div class="panel-section">
+            <h3 class="panel-section-title">En-tête section galerie</h3>
+            <div class="field-grid">
+              <div class="field-group">
+                <label>Sous-titre</label>
+                <input type="text" data-path="gallery.subtitle" placeholder="NOTRE ATELIER">
+              </div>
+              <div class="field-group">
+                <label>Titre</label>
+                <input type="text" data-path="gallery.title" placeholder="Fabrication de Haute Précision">
+              </div>
+            </div>
+            <div class="field-group">
+              <label>Description</label>
+              <textarea data-path="gallery.description" rows="2"></textarea>
+            </div>
+          </div>
+          <div class="panel-section">
+            <h3 class="panel-section-title">Images de la galerie</h3>
+            <div id="gallery-images-container"></div>
+            <button class="add-btn" id="add-gallery-image">+ Ajouter une image</button>
+          </div>
+        </div>
+
+        <!-- Chat -->
+        <div class="panel" id="panel-chat">
+          <div class="panel-section">
+            <p class="panel-hint">Chaque réponse du chatbot est déclenchée par des mots-clés. Entrez les mots-clés séparés par des virgules.</p>
+            <div id="chat-container"></div>
+            <button class="add-btn" id="add-chat-response">+ Ajouter une réponse</button>
+          </div>
+        </div>
+
+      </div><!-- /panels -->
+    </main>
+  </div><!-- /app -->
+
+  <script src="admin.js"></script>
+</body>
+</html>
